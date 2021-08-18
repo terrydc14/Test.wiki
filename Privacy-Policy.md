@@ -9,5 +9,5 @@ You may not assign or grant all rights and licenses in accordance with the Terms
 5. Implementation of the "Privacy Policy"
 We regularly review the implementation of our privacy policy. If you have any questions or suggestions about our privacy policy, please contact us.
 
-https://play.google.com/store/apps/details?id=com.dragon.unityproject 
+https://play.google.com/store/apps/details?id=com.dragon.unityproject
 http://tfpublic1.oss-us-west-1.aliyuncs.com/TengFengPrivacyPolicy.html 
